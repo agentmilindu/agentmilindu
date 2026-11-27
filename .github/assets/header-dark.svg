@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 140" width="840" height="140" role="img" aria-labelledby="header-dark-title header-dark-desc">
+  <title id="header-dark-title">Milindu Sanoj Kumarage — Agentic Systems Architect</title>
+  <desc id="header-dark-desc">Editorial masthead for Milindu Sanoj Kumarage in Singapore, bridging milindu.si and superintelligence.buzz.</desc>
+  <rect width="840" height="140" fill="#0D1117" />
+  <rect x="24" y="30" width="4" height="4" fill="#D29922" />
+  <text x="36" y="36" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="11" letter-spacing="1.32" fill="#6E7681">AGENTIC SYSTEMS ARCHITECT • SINGAPORE</text>
+  <text x="24" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="400" fill="#F0F6FC">Milindu Sanoj Kumarage</text>
+  <line x1="24" y1="100" x2="816" y2="100" stroke="#30363D" stroke-width="1" />
+  <text x="24" y="122" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.1" fill="#8B949E">AGENTIC AI · DISTRIBUTED SYSTEMS · SUPERINTELLIGENCE</text>
+  <text x="816" y="122" text-anchor="end" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="10.5" letter-spacing="1.1" fill="#58A6FF">MILINDU.SI  /  SUPERINTELLIGENCE.BUZZ</text>
+</svg>
