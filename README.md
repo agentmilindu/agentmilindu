@@ -35,14 +35,10 @@ Archives: [milindu.si/blog](https://milindu.si/blog/) · [superintelligence.buzz
 
 ### Selected Builds & Active Ventures
 
-- **[Zu.lk](https://zu.lk)** ([MCP & Agent Skills](https://github.com/Zu-lk/zulk-short-url-skill)) — AI-first URL shortener exposing native `MCP` tools and deterministic agent integrations.
-- **[RSVP.now](https://rsvp.now)** — Event curation and registration engine built for fast, low-friction community gatherings.
 - **[curl-ai](https://github.com/agentmilindu/curl-ai)** — Rust drop-in `cURL` replacement emitting token-efficient `TOON` payloads for LLM agents.
-- **[LocalCloud](https://github.com/agentmilindu/LocalCloud)** — Local-first cloud infrastructure sandbox for deterministic integration testing.
+- **[LocalCloud](https://github.com/agentmilindu/LocalCloud)** — Rust local development orchestrator (`devcloudd` lazy-loading reverse proxy and `devcloudctl` CLI) with cold-start support.
 - **[superintelligence.buzz](https://superintelligence.buzz)** — Editorial publication covering frontier inference mechanics, compute economics, and ASI horizons.
 
 ---
 
 [milindu.si](https://milindu.si) · [superintelligence.buzz](https://superintelligence.buzz) · [LinkedIn](https://www.linkedin.com/in/agentmilindu/) · [RSS](https://milindu.si/rss.xml) · [Contact](https://milindu.si/contact/)
-
-*Zero Ads · Zero Trackers · Zero Sensationalism*
