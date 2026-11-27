@@ -37,7 +37,9 @@ Archives: [milindu.si/blog](https://milindu.si/blog/) · [superintelligence.buzz
 
 - **[curl-ai](https://github.com/agentmilindu/curl-ai)** — Rust drop-in `cURL` replacement emitting token-efficient `TOON` payloads for LLM agents.
 - **[LocalCloud](https://github.com/agentmilindu/LocalCloud)** — Rust local development orchestrator (`devcloudd` lazy-loading reverse proxy and `devcloudctl` CLI) with cold-start support.
+- **[now-cli](https://github.com/leopardslab/now-cli)** — Rust-native local task runner executing project commands inside ephemeral Docker-backed containers.
 - **[superintelligence.buzz](https://superintelligence.buzz)** — Editorial publication covering frontier inference mechanics, compute economics, and ASI horizons.
+- **[kopi.today](https://kopi.today)** — Interactive Singapore kopitiam order builder and translator for local `Kopi` and `Teh` combinations.
 
 ---
 
