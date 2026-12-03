@@ -23,10 +23,10 @@ Senior Lead Engineer and Agentic Systems Architect directing engineering for dis
 ### Featured Writing & Field Notes
 
 <!-- WRITING:START -->
+- `2026-12-01` · **[Hard to Find, Easy to Check: RSA, Unverified Claims, and the Burden of Proof](https://superintelligence.buzz/essays/hard-to-find-easy-to-check-rsa/)** — *RSA's security rests on a problem no one has solved, not on a proof.* (`#Systems-Craft` · `superintelligence.buzz`)
 - `2026-11-25` · **[Truth Without Comprehension: What a Seventeen-Million-Line Proof Reveals About Intelligence and Control](https://superintelligence.buzz/essays/truth-without-comprehension/)** — *A machine-checked proof of the Riemann Hypothesis sparked debate over whether superintelligence is arriving.* (`#Human-Horizons` · `superintelligence.buzz`)
 - `2026-11-24` · **[What We Learned Using A2UI for a Dynamic Analytics Dashboard](https://milindu.si/blog/what-we-learned-using-a2ui-for-a-dynamic-analytics-dashboard/)** — *What we learned building a dynamic analytics dashboard with A2UI: letting the AI design the layout while the server owns every number, plus 8 real caveats.* (`#Field-Notes` · `milindu.si`)
 - `2026-11-08` · **[System One as a Judge: How We Augmented Three Production Setups](https://milindu.si/blog/how-we-pair-rules-an-ai-judge-and-human-gates/)** — *There is a new boom of System One models like Jev and Clef.* (`#Field-Notes` · `milindu.si`)
-- `2026-10-21` · **[The Co-Evolution of Task and Harness: Why Lean Execution Models Are Leaving the Chat Window Behind](https://superintelligence.buzz/essays/the-co-evolution-of-task-and-harness/)** — *For years, foundation models were optimized to produce pleasant conversational prose inside browser windows.* (`#Systems-Craft` · `superintelligence.buzz`)
 <!-- WRITING:END -->
 
 Archives: [milindu.si/blog](https://milindu.si/blog/) · [superintelligence.buzz](https://superintelligence.buzz)
