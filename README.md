@@ -8,7 +8,7 @@
 
 Senior Lead Engineer and Agentic Systems Architect directing engineering for distributed clinical platforms in Singapore while pursuing an MSc in Computer Science (AI) at UIUC. My work focuses on deterministic agent harnesses, inference efficiency, and cognitive architectures on the path toward superintelligence.
 
-[![@agentmilindu's ProofGrid Contributions](https://proofgrid.veventii.com/api/grid/agentmilindu?rx=5.5)](https://proofgrid.veventii.com/agentmilindu?rx=5.5)
+[![@agentmilindu's ProofGrid Contributions](https://proofgrid.veventii.com/api/grid/agentmilindu?theme=nord&mode=tinted&rx=5.5)](https://proofgrid.veventii.com/agentmilindu?rx=5.5)[![@agentmilindu's ProofGrid Contributions](https://proofgrid.veventii.com/api/grid/agentmilindu?rx=5.5)](https://proofgrid.veventii.com/agentmilindu?rx=5.5)
 
 [`UIUC MSc CS (AI)`](https://milindu.si/credentials/) · [`Cornell CAIO`](https://milindu.si/credentials/) · [`MIT Applied Agentic AI`](https://milindu.si/credentials/) · [`Stanford XCS221`](https://milindu.si/credentials/) · [`CKAD`](https://milindu.si/credentials/) · [`Ex-GDE (Cloud)`](https://milindu.si/credentials/)
 
