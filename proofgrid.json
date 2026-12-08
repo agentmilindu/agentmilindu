@@ -1,5 +1,12 @@
 {
   "version": 1,
+  "profile": {
+    "theme": "light",
+    "darkTheme": "emerald",
+    "mode": "unified",
+    "view": "git",
+    "rx": 2.5
+  },
   "updatedAt": "2026-12-08T13:41:22Z",
   "counts": {},
   "agentCounts": {
