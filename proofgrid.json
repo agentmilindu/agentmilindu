@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-08T13:49:03.905Z",
+  "profile": {
+    "theme": "light",
+    "darkTheme": "emerald",
+    "mode": "unified",
+    "view": "git",
+    "rx": 2.5
+  }
+}
