@@ -1,12 +1,17 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T15:28:58.085Z",
+  "updatedAt": "2026-12-08T15:31:32.753Z",
   "profile": {
     "theme": "light",
     "darkTheme": "emerald",
-    "mode": "unified",
-    "view": "git",
-    "rx": 2.5
+    "mode": "tinted",
+    "view": "all",
+    "rx": 5.5
+  },
+  "handles": {
+    "gitlab": "agentmilindu",
+    "hf": "agentmilindu",
+    "codeberg": "agentmilindu"
   },
   "agentCounts": {
     "2026-01-16": {
