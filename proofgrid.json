@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T15:05:11.956Z",
+  "updatedAt": "2026-12-08T15:28:58.085Z",
   "profile": {
     "theme": "light",
     "darkTheme": "emerald",
@@ -539,35 +539,16 @@
     }
   },
   "agentSummary": {
-    "totalTokens": 12241081342,
-    "inputTokens": 310941,
-    "outputTokens": 28586046,
-    "cacheTokens": 12212184355,
-    "estimatedCostUsd": 4093.38,
+    "totalTokens": 12240000000,
+    "estimatedCostUsd": 4100,
     "totalSessions": 35911,
     "topModel": "claude-sonnet-5",
-    "models": {
-      "claude-sonnet-5": 6030185999,
-      "claude-opus-5-5": 2651557614,
-      "claude-opus-5": 2022121993,
-      "claude-sonnet-5-5": 1526811971,
-      "claude-code": 2732940,
-      "claude-haiku-4-5-20251001": 2390052,
-      "claude-fable-5-2": 2232353,
-      "claude-sonnet-4-6": 2146443,
-      "claude-haiku-5-5": 591237,
-      "gpt-5-codex": 310744,
-      "synthetic": 349,
-      "gemini-antigravity": 194
-    },
+    "models": {},
     "agentTotals": {
       "gemini": 195,
       "codex": 7,
       "claude": 35709
     },
-    "agentTokens": {
-      "claude": 12240770598,
-      "codex": 310744
-    }
+    "agentTokens": {}
   }
 }
