@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T15:31:32.753Z",
+  "updatedAt": "2026-12-09T17:06:20.511Z",
   "profile": {
     "theme": "light",
     "darkTheme": "emerald",
@@ -63,22 +63,44 @@
       "claude": 24
     },
     "2026-05-24": {
-      "gemini": 1
+      "gemini": 165
     },
     "2026-05-28": {
-      "gemini": 1
+      "gemini": 170
     },
     "2026-05-29": {
-      "gemini": 1
+      "gemini": 14
+    },
+    "2026-05-30": {
+      "gemini": 740
     },
     "2026-05-31": {
-      "gemini": 1
+      "gemini": 270
+    },
+    "2026-06-10": {
+      "gemini": 29
+    },
+    "2026-06-11": {
+      "gemini": 604
     },
     "2026-06-12": {
-      "claude": 11
+      "claude": 11,
+      "gemini": 749
     },
     "2026-06-13": {
       "gemini": 1
+    },
+    "2026-06-27": {
+      "gemini": 19
+    },
+    "2026-06-28": {
+      "gemini": 71
+    },
+    "2026-06-29": {
+      "gemini": 23
+    },
+    "2026-06-30": {
+      "gemini": 15
     },
     "2026-07-01": {
       "claude": 22
@@ -94,11 +116,11 @@
     },
     "2026-07-20": {
       "claude": 525,
-      "gemini": 1
+      "gemini": 17
     },
     "2026-07-21": {
       "claude": 318,
-      "gemini": 2
+      "gemini": 42
     },
     "2026-07-22": {
       "claude": 419,
@@ -106,17 +128,17 @@
     },
     "2026-07-23": {
       "claude": 32,
-      "gemini": 17
+      "gemini": 612
     },
     "2026-07-24": {
       "claude": 43,
-      "gemini": 1
+      "gemini": 221
     },
     "2026-07-25": {
-      "gemini": 1
+      "gemini": 16
     },
     "2026-07-26": {
-      "gemini": 1
+      "gemini": 34
     },
     "2026-07-27": {
       "claude": 549
@@ -128,22 +150,35 @@
       "claude": 249
     },
     "2026-07-30": {
-      "claude": 7
+      "claude": 7,
+      "gemini": 61
     },
     "2026-07-31": {
-      "gemini": 1
+      "gemini": 270
+    },
+    "2026-08-01": {
+      "gemini": 393
+    },
+    "2026-08-02": {
+      "gemini": 265
     },
     "2026-08-03": {
-      "claude": 129
+      "claude": 129,
+      "gemini": 87
     },
     "2026-08-04": {
-      "claude": 266
+      "claude": 266,
+      "gemini": 5
     },
     "2026-08-05": {
       "claude": 994
     },
+    "2026-08-06": {
+      "gemini": 46
+    },
     "2026-08-07": {
-      "claude": 163
+      "claude": 163,
+      "gemini": 21
     },
     "2026-08-08": {
       "claude": 431
@@ -153,13 +188,18 @@
     },
     "2026-08-11": {
       "claude": 308,
-      "gemini": 1
+      "gemini": 53
+    },
+    "2026-08-12": {
+      "gemini": 18
     },
     "2026-08-13": {
-      "claude": 147
+      "claude": 147,
+      "gemini": 19
     },
     "2026-08-14": {
-      "claude": 4
+      "claude": 4,
+      "gemini": 175
     },
     "2026-08-16": {
       "claude": 275
@@ -237,27 +277,31 @@
       "claude": 66
     },
     "2026-09-13": {
-      "gemini": 2
+      "gemini": 1293
     },
     "2026-09-14": {
-      "claude": 176
+      "claude": 176,
+      "gemini": 348
     },
     "2026-09-15": {
-      "claude": 182
+      "claude": 182,
+      "gemini": 494
     },
     "2026-09-16": {
-      "claude": 12
+      "claude": 12,
+      "gemini": 998
     },
     "2026-09-17": {
-      "claude": 126
+      "claude": 126,
+      "gemini": 1911
     },
     "2026-09-18": {
       "claude": 313,
-      "gemini": 1
+      "gemini": 913
     },
     "2026-09-19": {
       "claude": 196,
-      "gemini": 1
+      "gemini": 1117
     },
     "2026-09-20": {
       "claude": 9
@@ -275,34 +319,37 @@
       "claude": 530
     },
     "2026-09-25": {
-      "claude": 387
+      "claude": 387,
+      "gemini": 97
     },
     "2026-09-26": {
-      "gemini": 2
+      "gemini": 1316
     },
     "2026-09-27": {
-      "gemini": 1
+      "gemini": 754
     },
     "2026-09-28": {
       "claude": 36,
-      "gemini": 1
+      "gemini": 522
     },
     "2026-09-29": {
-      "claude": 87
+      "claude": 87,
+      "gemini": 305
     },
     "2026-09-30": {
-      "gemini": 1
+      "gemini": 450
     },
     "2026-10-01": {
       "claude": 22,
-      "gemini": 1
+      "gemini": 510
     },
     "2026-10-02": {
-      "claude": 446
+      "claude": 446,
+      "gemini": 657
     },
     "2026-10-03": {
       "claude": 671,
-      "gemini": 5
+      "gemini": 1021
     },
     "2026-10-04": {
       "claude": 581
@@ -312,7 +359,7 @@
     },
     "2026-10-06": {
       "claude": 513,
-      "gemini": 1
+      "gemini": 49
     },
     "2026-10-07": {
       "claude": 357
@@ -328,62 +375,65 @@
     },
     "2026-10-11": {
       "claude": 116,
-      "gemini": 3
+      "gemini": 1736
     },
     "2026-10-12": {
-      "claude": 110
+      "claude": 110,
+      "gemini": 1004
     },
     "2026-10-13": {
       "claude": 164
     },
     "2026-10-14": {
-      "claude": 166
+      "claude": 166,
+      "gemini": 449
     },
     "2026-10-15": {
       "claude": 451,
-      "gemini": 1
+      "gemini": 536
     },
     "2026-10-16": {
       "claude": 970,
-      "gemini": 10
+      "gemini": 127
     },
     "2026-10-17": {
-      "claude": 1042
+      "claude": 1042,
+      "gemini": 247
     },
     "2026-10-18": {
       "claude": 50,
-      "gemini": 13
+      "gemini": 292
     },
     "2026-10-19": {
-      "gemini": 2
+      "gemini": 206
     },
     "2026-10-20": {
       "claude": 604,
-      "gemini": 2
+      "gemini": 244
     },
     "2026-10-21": {
       "claude": 576,
-      "gemini": 2
+      "gemini": 361
     },
     "2026-10-22": {
       "claude": 228,
-      "gemini": 2
+      "gemini": 149
     },
     "2026-10-23": {
       "claude": 261,
-      "gemini": 1
+      "gemini": 77
     },
     "2026-10-24": {
       "claude": 147,
-      "gemini": 1
+      "gemini": 66
     },
     "2026-10-26": {
       "claude": 371,
-      "gemini": 2
+      "gemini": 164
     },
     "2026-10-27": {
       "claude": 451,
-      "gemini": 1
+      "gemini": 127
     },
     "2026-10-28": {
       "claude": 817
@@ -395,19 +445,20 @@
       "claude": 681
     },
     "2026-10-31": {
-      "claude": 301
+      "claude": 301,
+      "gemini": 101
     },
     "2026-11-01": {
       "claude": 201,
-      "gemini": 2
+      "gemini": 658
     },
     "2026-11-02": {
       "claude": 240,
-      "gemini": 11
+      "gemini": 358
     },
     "2026-11-03": {
       "claude": 103,
-      "gemini": 1
+      "gemini": 225
     },
     "2026-11-04": {
       "claude": 238,
@@ -415,144 +466,153 @@
     },
     "2026-11-05": {
       "claude": 171,
-      "gemini": 1
+      "gemini": 113
     },
     "2026-11-06": {
       "claude": 166,
-      "gemini": 2
+      "gemini": 512
     },
     "2026-11-07": {
-      "gemini": 2
+      "gemini": 398
     },
     "2026-11-08": {
       "claude": 479,
-      "gemini": 1
+      "gemini": 187
     },
     "2026-11-09": {
       "claude": 46,
-      "gemini": 1
+      "gemini": 290
     },
     "2026-11-10": {
       "claude": 146,
-      "gemini": 5
+      "gemini": 521
     },
     "2026-11-11": {
       "claude": 94,
-      "gemini": 1
+      "gemini": 114
     },
     "2026-11-12": {
       "claude": 215,
-      "gemini": 2
+      "gemini": 184
     },
     "2026-11-13": {
       "claude": 373,
-      "gemini": 1
+      "gemini": 704
     },
     "2026-11-14": {
-      "claude": 40
+      "claude": 40,
+      "gemini": 438
     },
     "2026-11-15": {
-      "gemini": 4
+      "gemini": 786
     },
     "2026-11-16": {
-      "claude": 167
+      "claude": 167,
+      "gemini": 27
     },
     "2026-11-17": {
       "claude": 262,
-      "gemini": 1
+      "gemini": 124
     },
     "2026-11-18": {
       "claude": 72,
-      "gemini": 1
+      "gemini": 75
     },
     "2026-11-19": {
       "claude": 253,
-      "gemini": 1
+      "gemini": 152
     },
     "2026-11-20": {
       "claude": 174,
-      "gemini": 3
+      "gemini": 257
     },
     "2026-11-21": {
       "claude": 63,
-      "gemini": 3
+      "gemini": 43
     },
     "2026-11-22": {
       "claude": 6,
-      "gemini": 1
+      "gemini": 44
     },
     "2026-11-23": {
       "claude": 238,
-      "gemini": 2
+      "gemini": 139
     },
     "2026-11-24": {
       "claude": 22,
-      "gemini": 7
+      "gemini": 137
     },
     "2026-11-25": {
       "claude": 84,
-      "gemini": 6
+      "gemini": 214
     },
     "2026-11-26": {
-      "gemini": 2
+      "gemini": 480
     },
     "2026-11-27": {
-      "gemini": 7
+      "gemini": 144
     },
     "2026-11-28": {
       "claude": 7,
-      "gemini": 2
+      "gemini": 126
     },
     "2026-11-29": {
-      "gemini": 2
+      "gemini": 256
     },
     "2026-11-30": {
       "claude": 15,
-      "gemini": 2
+      "gemini": 159
     },
     "2026-12-01": {
       "claude": 541,
-      "gemini": 2
+      "gemini": 41
     },
     "2026-12-02": {
       "claude": 168,
-      "gemini": 1
+      "gemini": 33
     },
     "2026-12-03": {
       "claude": 130,
-      "gemini": 1
+      "gemini": 5
     },
     "2026-12-04": {
       "claude": 364,
-      "gemini": 1
+      "gemini": 6
     },
     "2026-12-05": {
       "claude": 10,
-      "gemini": 1
+      "gemini": 5
     },
     "2026-12-06": {
       "claude": 416,
-      "gemini": 1
+      "gemini": 214
     },
     "2026-12-07": {
       "claude": 207,
-      "gemini": 3
+      "gemini": 147
     },
     "2026-12-08": {
-      "claude": 17,
-      "gemini": 2
+      "claude": 62,
+      "gemini": 183
+    },
+    "2026-12-09": {
+      "claude": 58,
+      "gemini": 263
+    },
+    "2026-12-10": {
+      "gemini": 1
     }
   },
   "agentSummary": {
-    "totalTokens": 12240000000,
-    "estimatedCostUsd": 4100,
-    "totalSessions": 35911,
+    "totalTokens": 14290000000,
+    "estimatedCostUsd": 5200,
+    "totalSessions": 68471,
     "topModel": "claude-sonnet-5",
     "models": {},
     "agentTotals": {
-      "gemini": 195,
+      "gemini": 32652,
       "codex": 7,
-      "claude": 35709
+      "claude": 35812
     },
     "agentTokens": {}
   }
